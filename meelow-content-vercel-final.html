@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MEELOW CONTENT — 120 Prompts para Criar Conteúdo com IA</title>
+<meta name="description" content="120 prompts para criar ideias, hooks e roteiros para TikTok, Reels e Shorts, além de dois bônus para criar conteúdo sem aparecer." />
+    <meta name="theme-color" content="#07080D" />
+    <meta property="og:title" content="MEELOW CONTENT — 120 Prompts para Criar Conteúdo com IA" />
+    <meta property="og:description" content="120 prompts para criar ideias, hooks e roteiros para TikTok, Reels e Shorts, com dois bônus inclusos." />
+    <meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  .strike-diag{
+    position: relative;
+    display: inline-block;
+  }
+  .strike-diag::after{
+    content: "";
+    position: absolute;
+    left: -4%;
+    right: -4%;
+    top: 50%;
+    height: 2px;
+    background: var(--muted-2);
+    transform: rotate(-14deg);
+    transform-origin: center;
+  }
+  .wa-mock{
+    max-width: 380px;
+    margin: 0 auto;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--border-strong);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  }
+  .wa-head{
+    background: #202c33;
+    padding: 14px 16px;
+    display:flex; align-items:center; gap:12px;
+  }
+  .wa-head .avatar{
+    width:38px; height:38px; border-radius:50%;
+    background: var(--grad);
+    display:flex; align-items:center; justify-content:center;
+    font-weight:700; font-size:14px; color:#fff;
+  }
+  .wa-head .name{ color:#fff; font-size:14.5px; font-weight:600; }
+  .wa-head .status{ color:#8a95a1; font-size:11.5px; margin-top:1px; }
+  .wa-body{
+    background:#0b141a;
+    background-image: radial-gradient(rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 14px 14px;
+    padding: 18px 14px;
+    display:flex; flex-direction:column; gap:8px;
+  }
+  .wa-bubble{
+    max-width: 78%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    line-height:1.45;
+    color:#e9edef;
+    position:relative;
+  }
+  .wa-bubble.in{ background:#202c33; align-self:flex-start; border-top-left-radius:2px; }
+  .wa-bubble.out{ background:#005c4b; align-self:flex-end; border-top-right-radius:2px; }
+  .wa-bubble .time{ display:block; text-align:right; font-size:10px; color:#8a95a1; margin-top:3px; }
+  .wa-disclaimer{
+    text-align:center; font-size:11.5px; color: var(--muted-2);
+    margin-top: 14px;
+  }
+  :root{
+    --bg: #07080D;
+    --bg-soft: #0B0D16;
+    --surface: #10121F;
+    --surface-2: #151830;
+    --border: rgba(255,255,255,0.08);
+    --border-strong: rgba(255,255,255,0.14);
+    --text: #F4F5FA;
+    --muted: #8A8FA8;
+    --muted-2: #5F6580;
+    --blue: #5B6EF0;
+    --blue-soft: #7C8AFF;
+    --violet: #9D6BFF;
+    --grad: linear-gradient(135deg, var(--blue) 0%, var(--violet) 100%);
+  }
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1,h2,h3, .display{
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+  p{ margin:0; }
+  a{ text-decoration:none; color:inherit; }
+  .wrap{ max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .section{ padding: 96px 0; position: relative; }
+  @media (max-width: 640px){ .section{ padding: 64px 0; } }
+
+  /* background texture */
+  .grid-bg{
+    position:absolute; inset:0;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 40%, transparent 100%);
+    pointer-events: none;
+  }
+  .glow{
+    position:absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    pointer-events:none;
+    opacity: 0.35;
+  }
+
+  /* nav */
+  header{
+    position: sticky; top:0; z-index: 50;
+    backdrop-filter: blur(14px);
+    background: rgba(7,8,13,0.7);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner{ display:flex; align-items:center; justify-content:space-between; height: 68px; }
+  .logo{ font-family:'Space Grotesk'; font-weight:700; font-size: 19px; letter-spacing: -0.01em; }
+  .logo span{ color: var(--blue-soft); }
+  .nav-cta{
+    background: var(--grad);
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    display:inline-block;
+    transition: transform .2s ease, box-shadow .2s ease;
+    box-shadow: 0 0 0 rgba(91,110,240,0);
+  }
+  .nav-cta:hover{ transform: translateY(-1px); box-shadow: 0 8px 24px rgba(91,110,240,0.35); }
+
+  /* badge/pill */
+  .pill{
+    display:inline-flex; align-items:center; gap:8px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    padding: 7px 16px 7px 8px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue-soft);
+  }
+  .pill .dot{
+    width: 8px; height:8px; border-radius:50%;
+    background: var(--grad);
+  }
+
+  /* buttons */
+  .btn-primary{
+    background: var(--grad);
+    color: white;
+    font-weight: 700;
+    padding: 18px 32px;
+    border-radius: 14px;
+    display:inline-flex; align-items:center; justify-content:center;
+    font-size: 17px;
+    box-shadow: 0 10px 30px rgba(91,110,240,0.28);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .btn-primary:hover{ transform: translateY(-2px); box-shadow: 0 16px 40px rgba(91,110,240,0.4); }
+  .btn-secondary{
+    border: 1px solid var(--border-strong);
+    color: var(--text);
+    font-weight: 600;
+    padding: 17px 28px;
+    border-radius: 14px;
+    display:inline-flex; align-items:center; justify-content:center;
+    font-size: 15px;
+    background: rgba(255,255,255,0.02);
+    transition: background .2s ease, border-color .2s ease;
+  }
+  .btn-secondary:hover{ background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.25); }
+
+  /* hero */
+  .hero{ padding: 76px 0 40px; position: relative; }
+  .hero-grid{
+    display:grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 56px;
+    align-items:center;
+  }
+  @media (max-width: 900px){ .hero-grid{ grid-template-columns: 1fr; gap: 48px; } }
+  .hero h1{
+    font-size: clamp(38px, 6vw, 62px);
+    line-height: 1.04;
+    font-weight: 700;
+  }
+  .hero h1 .line2{
+    display:block;
+    color: var(--muted);
+    font-size: 0.5em;
+    font-weight: 600;
+    margin-top: 14px;
+    letter-spacing: -0.01em;
+  }
+  .hero-sub{
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 480px;
+    margin-top: 24px;
+  }
+  .stat-row{ display:flex; gap: 28px; margin-top: 32px; flex-wrap: wrap; }
+  .stat{ }
+  .stat .num{ font-family:'Space Grotesk'; font-size: 32px; font-weight:700; }
+  .stat .num span{ background: var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .stat .label{ color: var(--muted-2); font-size: 13px; margin-top: 2px; }
+
+  .price-block{ display:flex; align-items:baseline; gap: 12px; margin-top: 36px; }
+  .price-block .price{ font-family:'Space Grotesk'; font-size: 44px; font-weight: 700; }
+  .price-block .price-note{ color: var(--muted-2); font-size: 13px; }
+
+  .cta-group{ display:flex; gap: 16px; margin-top: 28px; flex-wrap: wrap; }
+
+  /* hero visual */
+  .hero-visual{ position: relative; height: 460px; }
+  @media (max-width: 900px){ .hero-visual{ height: 340px; margin-top: 8px; } }
+  .float-card{
+    position:absolute;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 20px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    animation: float 7s ease-in-out infinite;
+  }
+  @keyframes float{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-14px); } }
+  .doc-card{
+    width: 280px; height: 360px;
+    left: 6%; top: 6%;
+    padding: 24px;
+    display:flex; flex-direction:column; gap:12px;
+  }
+  .doc-card .doc-head{ display:flex; align-items:center; gap:10px; margin-bottom: 6px; }
+  .doc-dot{ width:9px; height:9px; border-radius:50%; }
+  .doc-line{ height: 9px; border-radius: 4px; background: rgba(255,255,255,0.08); }
+  .prompt-chip{
+    width: 260px;
+    left: 40%; top: 62%;
+    padding: 18px 20px;
+    display:flex; flex-direction:column; gap: 8px;
+    animation-delay: 1.4s;
+  }
+  .prompt-chip .tag{ font-size:11px; font-weight:700; color: var(--blue-soft); text-transform:uppercase; letter-spacing: 0.06em; }
+  .prompt-chip .txt{ font-size: 13px; color: var(--muted); line-height:1.5; }
+  .badge-card{
+    width: 190px;
+    right: 2%; top: 0%;
+    padding: 20px;
+    text-align:center;
+    animation-delay: 0.7s;
+  }
+  .badge-card .n{ font-family:'Space Grotesk'; font-size: 30px; font-weight:700; }
+  .badge-card .l{ font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  /* generic section head */
+  .kicker{ color: var(--blue-soft); font-weight: 700; font-size: 14px; }
+  .section-head{ max-width: 620px; margin-bottom: 52px; }
+  .section-head h2{ font-size: clamp(28px, 4vw, 40px); line-height: 1.15; font-weight: 700; }
+  .section-head p{ color: var(--muted); font-size: 16px; margin-top: 16px; line-height: 1.6; }
+
+  /* problem cards */
+  .problem-grid{
+    display:grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  }
+  @media (max-width: 900px){ .problem-grid{ grid-template-columns: repeat(2,1fr); } }
+  @media (max-width: 600px){ .problem-grid{ grid-template-columns: 1fr; } }
+  .problem-card{
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    font-size: 15.5px;
+    line-height: 1.5;
+    color: #D7D9E6;
+    opacity:0; transform: translateY(16px);
+    transition: opacity .6s ease, transform .6s ease;
+  }
+  .problem-card.in{ opacity:1; transform: translateY(0); }
+  .problem-card:nth-child(4){ grid-column: span 1; }
+
+  /* flow */
+  .flow{
+    display:flex; align-items:center; justify-content:center; gap: 10px;
+    flex-wrap: wrap; margin-top: 8px;
+  }
+  .flow-step{
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 14.5px;
+    white-space: nowrap;
+  }
+  .flow-step.hi{
+    background: var(--grad);
+    border-color: transparent;
+  }
+  .flow-arrow{ color: var(--muted-2); font-size: 18px; }
+
+  /* product mockup section */
+  .product-grid{
+    display:grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items:center;
+  }
+  @media (max-width: 900px){ .product-grid{ grid-template-columns: 1fr; } }
+  .product-grid.reverse{ grid-template-columns: 1.1fr 0.9fr; }
+  @media (max-width: 900px){ .product-grid.reverse{ grid-template-columns: 1fr; } }
+  .pdf-mock{
+    position:relative; height: 420px;
+  }
+  .pdf-page{
+    position:absolute;
+    width: 240px; height: 320px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 14px;
+    box-shadow: 0 24px 50px rgba(0,0,0,0.45);
+    padding: 20px;
+  }
+  .pdf-page.p1{ left: 10%; top: 40px; transform: rotate(-6deg); z-index:1; }
+  .pdf-page.p2{ left: 32%; top: 0; z-index:2; }
+  .pdf-page.p3{ left: 54%; top: 40px; transform: rotate(6deg); z-index:1; }
+  .pdf-page .top{ display:flex; gap:6px; margin-bottom:14px; }
+  .pdf-page .dot{ width:7px; height:7px; border-radius:50%; background: rgba(255,255,255,0.15); }
+  .pdf-page .ln{ height:7px; border-radius:3px; background: rgba(255,255,255,0.08); margin-bottom:8px; }
+  .pdf-page .num{ font-family:'Space Grotesk'; font-weight:700; color: var(--blue-soft); font-size:12px; margin-bottom:10px; }
+
+  .feature-list{ display:flex; flex-direction:column; gap: 16px; margin-top: 28px; }
+  .feature-item{ display:flex; gap: 14px; align-items:flex-start; }
+  .feature-icon{
+    width: 30px; height:30px; border-radius: 9px;
+    background: var(--surface-2); border:1px solid var(--border-strong);
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0; margin-top:2px;
+  }
+  .feature-item .t{ font-weight:600; font-size:15px; }
+  .feature-item .d{ color: var(--muted); font-size: 14px; margin-top:2px; line-height:1.5; }
+
+  /* bonus */
+  .bonus-grid{ display:grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 760px){ .bonus-grid{ grid-template-columns: 1fr; } }
+  .bonus-card{
+    background: linear-gradient(180deg, var(--surface) 0%, var(--bg-soft) 100%);
+    border: 1px solid var(--border-strong);
+    border-radius: 20px;
+    padding: 32px;
+    position: relative;
+    overflow:hidden;
+  }
+  .bonus-card::before{
+    content:'';
+    position:absolute; top:-40%; right:-30%;
+    width: 220px; height:220px; border-radius:50%;
+    background: var(--grad); filter: blur(70px); opacity: 0.18;
+  }
+  .bonus-tag{
+    display:inline-block; font-size: 12px; font-weight:700;
+    color: var(--muted-2); border: 1px solid var(--border-strong);
+    padding: 4px 10px; border-radius: 999px; margin-bottom: 18px;
+  }
+  .bonus-card h3{ font-size: 22px; margin-bottom: 12px; }
+  .bonus-card p{ color: var(--muted); font-size: 15px; line-height:1.6; }
+
+  /* value stack */
+  .stack{
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 24px;
+    padding: 8px;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+  .stack-row{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 20px 24px;
+  }
+  .stack-row + .stack-row{ border-top: 1px solid var(--border); }
+  .stack-row .name{ font-weight:600; font-size: 15.5px; }
+  .stack-row .sub{ color: var(--muted-2); font-size: 13px; margin-top:2px; }
+  .stack-total{
+    background: var(--surface-2);
+    border-radius: 18px;
+    padding: 24px;
+    margin-top: 4px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .stack-total .label{ font-size: 14px; color: var(--muted); }
+  .stack-total .value{ font-family:'Space Grotesk'; font-size: 34px; font-weight:700; }
+
+  /* how it works */
+  .steps{ display:grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+  @media (max-width: 760px){ .steps{ grid-template-columns:1fr; } }
+  .step{ position: relative; padding-left: 4px; }
+  .step .n{
+    font-family:'Space Grotesk'; font-size: 42px; font-weight:700;
+    background: var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;
+    line-height:1;
+  }
+  .step h3{ font-size: 18px; margin-top: 14px; margin-bottom:8px; }
+  .step p{ color: var(--muted); font-size: 14.5px; line-height:1.55; }
+
+  /* who for / not for */
+  .who-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+  @media (max-width: 900px){ .who-grid{ grid-template-columns: repeat(2,1fr); } }
+  @media (max-width: 560px){ .who-grid{ grid-template-columns: 1fr; } }
+  .who-card{
+    background: var(--surface); border:1px solid var(--border);
+    border-radius: 14px; padding: 18px 20px;
+    font-size: 14.5px; font-weight: 500; color: #D7D9E6;
+    display:flex; gap: 10px; align-items:flex-start;
+  }
+  .who-card .ic{ color: var(--blue-soft); flex-shrink:0; margin-top:1px; }
+  .not-list{ display:flex; flex-direction:column; gap: 14px; max-width: 640px; }
+  .not-item{
+    display:flex; gap: 12px; align-items:flex-start;
+    padding: 16px 20px; border-radius: 14px;
+    background: rgba(255,255,255,0.015);
+    border: 1px solid var(--border);
+    color: var(--muted); font-size: 15px; line-height:1.5;
+  }
+  .not-item .ic{ color: #6B7089; flex-shrink:0; margin-top:2px; }
+
+  /* offer */
+  .offer-box{
+    background: linear-gradient(180deg, rgba(91,110,240,0.08), rgba(157,107,255,0.03));
+    border: 1px solid var(--border-strong);
+    border-radius: 28px;
+    padding: 48px;
+    text-align:center;
+    position: relative;
+    overflow:hidden;
+  }
+  @media (max-width: 640px){ .offer-box{ padding: 32px 22px; } }
+  .offer-items{ display:flex; justify-content:center; gap: 12px; flex-wrap:wrap; margin: 28px 0; }
+  .offer-item{
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 12px;
+    padding: 12px 18px;
+    font-size: 14px; font-weight:600;
+  }
+  .offer-item .s{ display:block; font-weight:400; color: var(--muted-2); font-size:12px; margin-top:2px; }
+  .offer-price{ font-family:'Space Grotesk'; font-size: 56px; font-weight:700; margin: 8px 0; }
+  .offer-micro{ color: var(--muted-2); font-size: 13px; margin-top: 18px; }
+
+  /* timer */
+  .timer-wrap{ text-align:center; margin: 0 0 40px; }
+  .timer-label{ color: var(--muted); font-size: 14px; margin-bottom: 6px; }
+  .timer-title{ font-weight:700; font-size: 15px; color: var(--blue-soft); margin-bottom: 14px; }
+  .timer{
+    display:inline-flex; gap: 10px;
+    font-family: 'Space Grotesk';
+    font-size: 44px; font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .timer .box{
+    background: var(--surface); border: 1px solid var(--border-strong);
+    border-radius: 14px; padding: 10px 18px; min-width: 78px;
+  }
+  .timer-ended{ font-size: 16px; color: var(--muted); font-weight: 600; }
+
+  /* testimonial placeholders */
+  .test-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+  @media (max-width: 800px){ .test-grid{ grid-template-columns: 1fr; } }
+  .test-card{
+    border: 1px dashed var(--border-strong);
+    border-radius: 16px;
+    padding: 28px 22px;
+    text-align:center;
+    color: var(--muted-2);
+  }
+  .test-avatar{
+    width: 44px; height:44px; border-radius:50%;
+    background: var(--surface-2); margin: 0 auto 14px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .test-card .t{ font-size: 13.5px; line-height:1.5; }
+
+  /* faq */
+  .faq{ max-width: 720px; margin: 0 auto; }
+  .faq-item{
+    border-bottom: 1px solid var(--border);
+  }
+  .faq-q{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 22px 4px; cursor:pointer; font-weight: 600; font-size: 16px;
+  }
+  .faq-icon{ transition: transform .3s ease; flex-shrink:0; color: var(--muted); }
+  .faq-item.open .faq-icon{ transform: rotate(45deg); }
+  .faq-a{
+    max-height:0; overflow:hidden; transition: max-height .35s ease, padding .35s ease;
+    color: var(--muted); font-size: 14.5px; line-height: 1.6; padding: 0 4px;
+  }
+  .faq-item.open .faq-a{ max-height: 220px; padding: 0 4px 22px; }
+
+  /* final cta */
+  .final-cta{ text-align:center; }
+  .final-cta h2{ font-size: clamp(30px,5vw,46px); font-weight:700; max-width: 640px; margin: 0 auto; }
+  .final-cta .sub{ color: var(--muted); font-size: 17px; margin: 20px auto 36px; max-width: 480px; }
+
+  footer{ border-top: 1px solid var(--border); padding: 48px 0 32px; }
+  .footer-inner{ display:flex; justify-content:space-between; align-items:flex-start; gap: 24px; flex-wrap: wrap; }
+  .footer-links{ display:flex; gap: 24px; flex-wrap:wrap; }
+  .footer-links a{ color: var(--muted); font-size: 14px; transition: color .2s ease; }
+  .footer-links a:hover{ color: var(--text); }
+  .footer-brand p{ color: var(--muted-2); font-size: 13.5px; margin-top: 6px; }
+
+  .reveal{ opacity:0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+  <noscript><div style="padding:12px 16px;background:#151830;color:#F4F5FA;text-align:center;font:14px Inter,sans-serif;">Ative o JavaScript para visualizar todas as animações e o contador da página.</div></noscript>
+
+<header>
+  <div class="wrap nav-inner">
+    <div class="logo">MEE<span>LOW</span></div>
+    <a href="#oferta" class="nav-cta">Quero acessar</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="glow" style="width:520px;height:520px; background: var(--blue); top:-120px; left:-160px;"></div>
+  <div class="glow" style="width:420px;height:420px; background: var(--violet); top:60px; right:-140px;"></div>
+  <div class="grid-bg" style="height:600px;"></div>
+  <div class="wrap hero-grid" style="position:relative;">
+    <div>
+      <span class="pill"><span class="dot"></span>Conteúdo + IA</span>
+      <h1 style="margin-top:22px;">
+        Crie conteúdo sem aparecer.
+        <span class="line2">Pare de ficar horas pensando no que postar.</span>
+      </h1>
+      <p class="hero-sub">120 prompts prontos para transformar ideias em hooks, roteiros e conteúdos para TikTok, Reels e Shorts usando IA.</p>
+
+      <div class="stat-row">
+        <div class="stat"><div class="num"><span>120</span></div><div class="label">prompts prontos</div></div>
+        <div class="stat"><div class="num"><span>+2</span></div><div class="label">bônus inclusos</div></div>
+        <div class="stat"><div class="num"><span>3</span></div><div class="label">materiais digitais</div></div>
+      </div>
+
+      <div class="price-block" style="flex-wrap:wrap; align-items:center;">
+        <div class="price" style="order:2;">R$29,90</div>
+        <div class="price-note" style="width:100%; order:3; margin-top:2px;">acesso imediato após a compra</div>
+      </div>
+
+      <div class="cta-group">
+        <a href="https://pay.kiwify.com.br/MTDQCDV" target="_blank" rel="noopener noreferrer" class="btn-primary">Quero o MEELOW CONTENT</a>
+        <a href="#produto" class="btn-secondary">Ver o que está incluso</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="float-card doc-card">
+        <div class="doc-head">
+          <div class="doc-dot" style="background:var(--blue-soft);"></div>
+          <div class="doc-dot" style="background:var(--violet);"></div>
+          <div class="doc-dot" style="background:rgba(255,255,255,0.15);"></div>
+        </div>
+        <div class="doc-line" style="width:70%;"></div>
+        <div class="doc-line" style="width:90%;"></div>
+        <div class="doc-line" style="width:55%;"></div>
+        <div style="height:14px;"></div>
+        <div class="doc-line" style="width:80%;"></div>
+        <div class="doc-line" style="width:65%;"></div>
+        <div class="doc-line" style="width:85%;"></div>
+        <div style="height:14px;"></div>
+        <div class="doc-line" style="width:50%;"></div>
+        <div class="doc-line" style="width:75%;"></div>
+      </div>
+      <div class="float-card prompt-chip">
+        <span class="tag">Prompt #042</span>
+        <span class="txt">Gere 5 hooks de vídeo sobre [tema] no formato de pergunta provocativa...</span>
+      </div>
+      <div class="float-card badge-card">
+        <div class="n">120</div>
+        <div class="l">prompts para IA</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Você sabe que precisa postar. O problema é saber o que postar.</h2>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card">Fico sem ideias.</div>
+      <div class="problem-card">Não sei como começar o roteiro.</div>
+      <div class="problem-card">Passo horas tentando pensar em conteúdo.</div>
+      <div class="problem-card">Não quero aparecer nos vídeos.</div>
+      <div class="problem-card">Tenho ideias, mas não consigo transformar em vídeos.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUÇÃO -->
+<section class="section" style="background: var(--bg-soft);">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin:0 auto 48px; text-align:center;">
+      <h2>Conheça o MEELOW CONTENT.</h2>
+      <p style="margin-left:auto; margin-right:auto;">Um kit criado para ajudar você a sair da página em branco e transformar ideias em conteúdo de forma mais rápida e organizada usando IA.</p>
+    </div>
+    <div class="flow reveal">
+      <span class="flow-step">Ideia</span><span class="flow-arrow">→</span>
+      <span class="flow-step hi">Prompt</span><span class="flow-arrow">→</span>
+      <span class="flow-step">Hook</span><span class="flow-arrow">→</span>
+      <span class="flow-step">Roteiro</span><span class="flow-arrow">→</span>
+      <span class="flow-step">Vídeo</span><span class="flow-arrow">→</span>
+      <span class="flow-step">Publicação</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUTO PRINCIPAL -->
+<section class="section" id="produto">
+  <div class="wrap">
+    <div class="product-grid">
+      <div class="pdf-mock reveal">
+        <div class="pdf-page p1">
+          <div class="top"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+          <div class="num">017</div>
+          <div class="ln" style="width:90%;"></div><div class="ln" style="width:70%;"></div><div class="ln" style="width:85%;"></div>
+        </div>
+        <div class="pdf-page p2">
+          <div class="top"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+          <div class="num">042</div>
+          <div class="ln" style="width:95%;"></div><div class="ln" style="width:60%;"></div><div class="ln" style="width:80%;"></div><div class="ln" style="width:40%;"></div>
+        </div>
+        <div class="pdf-page p3">
+          <div class="top"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+          <div class="num">089</div>
+          <div class="ln" style="width:75%;"></div><div class="ln" style="width:88%;"></div><div class="ln" style="width:55%;"></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="kicker">MEELOW CONTENT</span>
+        <h2 style="font-size: clamp(26px,3.6vw,34px); margin-top:10px;">120 prompts para nunca mais travar na criação.</h2>
+        <p style="color:var(--muted); margin-top:16px; font-size:15.5px; line-height:1.6;">Uma coleção de 120 prompts para ajudar você a gerar ideias, hooks, roteiros e conteúdos para redes sociais.</p>
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-icon">💡</div>
+            <div><div class="t">Ideias sob demanda</div><div class="d">Prompts para gerar pautas quando a mente bater em branco.</div></div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🎬</div>
+            <div><div class="t">Hooks e roteiros</div><div class="d">Estruturas prontas para os primeiros segundos e para o corpo do vídeo.</div></div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📱</div>
+            <div><div class="t">Feito para redes verticais</div><div class="d">Pensado para TikTok, Reels e Shorts.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BÔNUS -->
+<section class="section" style="background: var(--bg-soft);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Incluso na compra</span>
+      <h2 style="margin-top:10px;">Dois bônus para completar o processo.</h2>
+    </div>
+    <div class="bonus-grid">
+      <div class="bonus-card reveal">
+        <span class="bonus-tag">Bônus 01</span>
+        <h3>MEELOW FACELESS</h3>
+        <p>Guia prático para criar vídeos sem aparecer, passando por roteiro, visual, narração, edição e publicação.</p>
+      </div>
+      <div class="bonus-card reveal">
+        <span class="bonus-tag">Bônus 02</span>
+        <h3>MEELOW 30 DAYS</h3>
+        <p>30 ideias de conteúdo organizadas em 30 dias, com hook, formato, ideia e CTA.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALOR -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin:0 auto 44px; text-align:center;">
+      <h2>Tudo isso em um único pacote.</h2>
+    </div>
+    <div class="stack reveal">
+      <div class="stack-row">
+        <div><div class="name">MEELOW CONTENT</div><div class="sub">120 prompts</div></div>
+      </div>
+      <div class="stack-row">
+        <div><div class="name">MEELOW FACELESS</div><div class="sub">Bônus</div></div>
+      </div>
+      <div class="stack-row">
+        <div><div class="name">MEELOW 30 DAYS</div><div class="sub">Bônus</div></div>
+      </div>
+      <div class="stack-total">
+        <div><div class="label">Total: 3 materiais digitais</div><div class="value">R$29,90</div></div>
+        <a href="https://pay.kiwify.com.br/MTDQCDV" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:14px 24px; font-size:14.5px;">Quero acessar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="section" style="background: var(--bg-soft);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Como funciona</span>
+      <h2 style="margin-top:10px;">Do pagamento ao primeiro conteúdo.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="n">01</div>
+        <h3>Compre</h3>
+        <p>Finalize a compra com segurança, direto pelo checkout.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n">02</div>
+        <h3>Receba o acesso</h3>
+        <p>Acesso liberado na área de membros logo após a confirmação do pagamento.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n">03</div>
+        <h3>Comece a criar</h3>
+        <p>Use os prompts para sair da ideia e chegar ao vídeo pronto para publicar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Feito para quem cria conteúdo hoje.</h2>
+    </div>
+    <div class="who-grid">
+      <div class="who-card reveal"><span class="ic">✓</span>Criadores iniciantes</div>
+      <div class="who-card reveal"><span class="ic">✓</span>Criadores de TikTok</div>
+      <div class="who-card reveal"><span class="ic">✓</span>Criadores de Reels</div>
+      <div class="who-card reveal"><span class="ic">✓</span>Criadores de Shorts</div>
+      <div class="who-card reveal"><span class="ic">✓</span>Quem quer criar conteúdo sem aparecer</div>
+      <div class="who-card reveal"><span class="ic">✓</span>Quem quer usar IA para acelerar a criação</div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM NÃO É -->
+<section class="section" style="background: var(--bg-soft);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Não é para você se...</h2>
+    </div>
+    <div class="not-list">
+      <div class="not-item reveal"><span class="ic">—</span>Você procura uma fórmula mágica para viralizar.</div>
+      <div class="not-item reveal"><span class="ic">—</span>Você espera resultados sem colocar o conteúdo em prática.</div>
+      <div class="not-item reveal"><span class="ic">—</span>Você não pretende realmente criar e publicar.</div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="section" id="oferta">
+  <div class="wrap">
+    <div id="timer-wrap" class="timer-wrap reveal">
+      <div class="timer-title">Condição especial</div>
+      <div class="timer-label" id="timer-status">Essa oferta termina em:</div>
+      <div class="timer" id="timer-display">
+        <div class="box">15</div><div class="box">00</div>
+      </div>
+    </div>
+
+    <div class="offer-box reveal">
+      <span class="pill"><span class="dot"></span>Oferta completa</span>
+      <div class="offer-items">
+        <div class="offer-item">MEELOW CONTENT<span class="s">120 prompts</span></div>
+        <div class="offer-item">MEELOW FACELESS<span class="s">Bônus</span></div>
+        <div class="offer-item">MEELOW 30 DAYS<span class="s">Bônus</span></div>
+      </div>
+      <div style="display:flex; align-items:baseline; gap:12px; justify-content:center; flex-wrap:wrap;">
+        <div class="offer-price" style="margin:0;">R$29,90</div>
+      </div>
+      <a href="https://pay.kiwify.com.br/MTDQCDV" target="_blank" rel="noopener noreferrer" class="btn-primary" style="margin-top:8px;">Quero começar agora</a>
+      <div class="offer-micro">Acesso digital após a confirmação do pagamento.</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin:0 auto 40px; text-align:center;">
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq reveal" id="faq">
+      <div class="faq-item">
+        <div class="faq-q">O que é o MEELOW CONTENT?<span class="faq-icon">+</span></div>
+        <div class="faq-a">É um kit com 120 prompts para ajudar a gerar ideias, hooks e roteiros de conteúdo para redes sociais usando IA, além de dois bônus complementares.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Preciso aparecer nos vídeos?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Não. O bônus MEELOW FACELESS foi pensado justamente para quem quer criar conteúdo sem aparecer.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Preciso saber usar IA?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Não é necessário conhecimento prévio. Os prompts são prontos para copiar e usar na ferramenta de IA que você preferir.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Como recebo o produto?<span class="faq-icon">+</span></div>
+        <div class="faq-a">O acesso é liberado na área de membros logo após a confirmação do pagamento.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">O que vem nos bônus?<span class="faq-icon">+</span></div>
+        <div class="faq-a">MEELOW FACELESS traz um guia para criar vídeos sem aparecer, e MEELOW 30 DAYS traz 30 ideias organizadas com hook, formato e CTA.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Posso usar os prompts em diferentes nichos?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Sim. Os prompts foram criados para se adaptar a diferentes temas e nichos de conteúdo.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="section final-cta">
+  <div class="wrap">
+    <h2 class="reveal">Pare de começar seus vídeos do zero.</h2>
+    <p class="sub reveal">Tenha ideias, estruturas e um processo para começar a produzir conteúdo.</p>
+    <a href="https://pay.kiwify.com.br/MTDQCDV" class="btn-primary reveal">Quero o MEELOW CONTENT</a>
+  </div>
+</section>
+
+
+<section class="section" id="termos" style="padding-top:48px;padding-bottom:48px;background:var(--bg-soft);">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-bottom:24px;">
+      <span class="kicker">Termos</span>
+      <h2 style="margin-top:10px;font-size:26px;">Termos de Uso</h2>
+      <p>O MEELOW CONTENT é um produto digital entregue por meio de área de membros. Ao realizar a compra, o cliente declara que fornecerá dados corretos e que utilizará os materiais de forma lícita. O acesso é pessoal e não deve ser compartilhado ou redistribuído.</p>
+    </div>
+  </div>
+</section>
+<section class="section" id="privacidade" style="padding-top:48px;padding-bottom:48px;">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-bottom:24px;">
+      <span class="kicker">Privacidade</span>
+      <h2 style="margin-top:10px;font-size:26px;">Política de Privacidade</h2>
+      <p>Os dados necessários para pagamento e entrega são processados pela plataforma de checkout e pela área de membros utilizada para disponibilizar o produto. Não solicitamos dados sensíveis diretamente nesta página. Para dúvidas sobre privacidade, entre em contato pelo e-mail indicado no rodapé.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <div class="logo">MEE<span>LOW</span></div>
+      <p>Ferramentas para criar melhor conteúdo.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#termos">Termos de Uso</a>
+      <a href="#privacidade">Política de Privacidade</a>
+      <a href="mailto:contato@meelow.com.br">Contato</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // scroll reveal
+  const revealEls = document.querySelectorAll('.reveal, .problem-card');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if(!wasOpen) item.classList.add('open');
+    });
+  });
+
+  // 15-minute promotional window persisted in this browser.
+  // For a real campaign, pair the timer with an actual promotion/checkout deadline.
+  const DURATION_MS = 15 * 60 * 1000;
+  const STORAGE_KEY = 'meelow_offer_deadline_v1';
+  let TARGET_TIME = Number(localStorage.getItem(STORAGE_KEY));
+  if (!Number.isFinite(TARGET_TIME) || TARGET_TIME <= Date.now()) {
+    TARGET_TIME = Date.now() + DURATION_MS;
+    localStorage.setItem(STORAGE_KEY, String(TARGET_TIME));
+  }
+  const timerDisplay = document.getElementById('timer-display');
+  const timerStatus = document.getElementById('timer-status');
+
+  function renderTime(ms){
+    const totalSec = Math.max(0, Math.floor(ms/1000));
+    const m = String(Math.floor(totalSec/60)).padStart(2,'0');
+    const s = String(totalSec%60).padStart(2,'0');
+    timerDisplay.innerHTML = `<div class="box">${m}</div><div class="box">${s}</div>`;
+  }
+
+  function tick(){
+    const remaining = TARGET_TIME - Date.now();
+    if(remaining <= 0){
+      timerStatus.textContent = 'Essa condição especial terminou.';
+      timerDisplay.innerHTML = '<div class="timer-ended">Oferta encerrada</div>';
+      clearInterval(intervalId);
+      return;
+    }
+    renderTime(remaining);
+  }
+  tick();
+  const intervalId = setInterval(tick, 1000);
+</script>
+
+</body>
+</html>
